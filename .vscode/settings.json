@@ -1,0 +1,10 @@
+
+{
+    "java.project.referencedLibraries": {
+        "include": [
+            "lib/**/*.jar",
+            "c:\\mysql-connector-j-9.4.0.jar",
+            "c:\\Users\\VICTUS\\Downloads\\itextpdf-5.5.13.3 (1).jar"
+        ],
+    }
+}
